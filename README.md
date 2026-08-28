@@ -4,6 +4,9 @@ Extract, isolate, clean and enhance **any single speaker's voice** from any sour
 a podcast, an interview — in one command. Chains a full open-source voice stack into a single
 zero-intervention pipeline.
 
+**Status:** built for studio use — isolates reference voices feeding downstream lipsync and
+dubbing work.
+
 ```
 yt-dlp → Demucs → pyannote → Whisper → MossFormer2 → Resemblyzer → SpeechScore
 download   stem    diarize    transcribe  enhance      speaker-match  quality
